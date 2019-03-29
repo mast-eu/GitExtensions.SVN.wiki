@@ -2,22 +2,22 @@
 
 | Command                                                                                         | Has optional arguments              | Supported by GitExtensions.SVN     | Notes |
 | ----------------------------------------------------------------------------------------------- | :---------------------------------: | ---------------------------------- | ----- |
-| [init](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-eminitem)                     | [yes](git-svn-commands#init)        | planned (see [#2](../../issues/2)) |
-| [fetch](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emfetchem)                   | [yes](git-svn-commands#fetch)       | planned (see [#1](../../issues/1)) |
-| [clone](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emcloneem)                   | [yes](git-svn-commands#clone)       | planned (see [#2](../../issues/2)) | Runs `init` and `fetch`.  It accepts all arguments that the `init` and `fetch` commands accept; with the exception of `--fetch-all` and `--parent`.
-| [rebase](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emrebaseem)                 | [yes](git-svn-commands#rebase)      | planned (see [#1](../../issues/1)) |
-| [dcommit](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emdcommitem)               | [yes](git-svn-commands#dcommit)     | planned (see [#1](../../issues/1)) |
+| [init](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-eminitem)                     | [yes](git-svn-commands#init)        | planned (see [#2](../issues/2)) |
+| [fetch](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emfetchem)                   | [yes](git-svn-commands#fetch)       | planned (see [#1](../issues/1)) |
+| [clone](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emcloneem)                   | [yes](git-svn-commands#clone)       | planned (see [#2](../issues/2)) | Runs `init` and `fetch`.  It accepts all arguments that the `init` and `fetch` commands accept; with the exception of `--fetch-all` and `--parent`.
+| [rebase](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emrebaseem)                 | [yes](git-svn-commands#rebase)      | planned (see [#1](../issues/1)) |
+| [dcommit](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emdcommitem)               | [yes](git-svn-commands#dcommit)     | planned (see [#1](../issues/1)) |
 | [branch](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-embranchem)                 | [yes](git-svn-commands#branch)      |                                    |
-| [tag](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emtagem)                       | -                                   | not planned ([ask for it](../../issues/new)) | This is a shorthand for `branch -t`.
+| [tag](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emtagem)                       | -                                   | not planned ([ask for it](../issues/new)) | This is a shorthand for `branch -t`.
 | [log](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emlogem)                       | [yes](git-svn-commands#log)         |                                    |
 | [blame](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emblameem)                   | [yes](git-svn-commands#blame)       |                                    |
 | [find-rev](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emfind-revem)             | [yes](git-svn-commands#find-rev)    |                                    |
-| [set-tree](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emset-treeem)             | -                                   | not planned ([ask for it](../../issues/new)) | You should consider using dcommit instead of this command.
+| [set-tree](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emset-treeem)             | -                                   | not planned ([ask for it](../issues/new)) | You should consider using dcommit instead of this command.
 | [create-ignore](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emcreate-ignoreem)   | -                                   |                                    |
 | [show-ignore](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emshow-ignoreem)       | -                                   |                                    |
 | [mkdirs](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emmkdirsem)                 | -                                   |                                    |
 | [commit-diff](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emcommit-diffem)       | [yes](git-svn-commands#commit-diff) |                                    |
-| [info](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-eminfoem)                     | -                                   | planned (see [#9](../../issues/9)) |
+| [info](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-eminfoem)                     | -                                   | planned (see [#9](../issues/9)) |
 | [proplist](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-emproplistem)             | -                                   |                                    |
 | [propget](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-empropgetem)               | -                                   |                                    |
 | [propset](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt-empropsetem)               | -                                   |                                    |
@@ -53,12 +53,12 @@
 
 | Argument | Supported by GitExtensions.SVN |
 | -------- | ------------------------------ |
-[`--localtime`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---localtime)                          | not planned (see [#1](../../issues/1))
-[`--parent`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---parent)                                | not planned (see [#1](../../issues/1))
-[`--ignore-refs=<regex>`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---ignore-refsltregexgt)     | not planned (see [#1](../../issues/1))
-[`--ignore-paths=<regex>`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---ignore-pathsltregexgt)   | not planned (see [#1](../../issues/1))
-[`--include-paths=<regex>`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---include-pathsltregexgt) | not planned (see [#1](../../issues/1))
-[`--log-window-size=<n>`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---log-window-sizeltngt)     | not planned (see [#1](../../issues/1))
+[`--localtime`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---localtime)                          | not planned (see [#1](../issues/1))
+[`--parent`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---parent)                                | not planned (see [#1](../issues/1))
+[`--ignore-refs=<regex>`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---ignore-refsltregexgt)     | not planned (see [#1](../issues/1))
+[`--ignore-paths=<regex>`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---ignore-pathsltregexgt)   | not planned (see [#1](../issues/1))
+[`--include-paths=<regex>`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---include-pathsltregexgt) | not planned (see [#1](../issues/1))
+[`--log-window-size=<n>`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---log-window-sizeltngt)     | not planned (see [#1](../issues/1))
 
 
 
@@ -75,7 +75,7 @@
 
 | Argument | Supported by GitExtensions.SVN |
 | -------- | ------------------------------ |
-[`--local`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt--l)   [`-l`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt--l) | not planned (see [#1](../../issues/1))
+[`--local`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt--l)   [`-l`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt--l) | not planned (see [#1](../issues/1))
 
 
 
@@ -83,10 +83,10 @@
 
 | Argument | Supported by GitExtensions.SVN |
 | -------- | ------------------------------ |
-[`--no-rebase`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---no-rebase)                          | not planned (see [#1](../../issues/1))
-[`--commit-url <URL>`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---commit-urlltURLgt)           | not planned (see [#1](../../issues/1))
-[`--mergeinfo=<mergeinfo>`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---mergeinfoltmergeinfogt) | not planned (see [#1](../../issues/1))
-[`--interactive`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---interactive)                      | not planned (see [#1](../../issues/1))
+[`--no-rebase`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---no-rebase)                          | not planned (see [#1](../issues/1))
+[`--commit-url <URL>`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---commit-urlltURLgt)           | not planned (see [#1](../issues/1))
+[`--mergeinfo=<mergeinfo>`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---mergeinfoltmergeinfogt) | not planned (see [#1](../issues/1))
+[`--interactive`](https://git-scm.com/docs/git-svn#Documentation/git-svn.txt---interactive)                      | not planned (see [#1](../issues/1))
 
 
 
